@@ -1,0 +1,15 @@
+.film-inspector {
+  position: fixed;
+  z-index: 3;
+  top: max(0.65rem, env(safe-area-inset-top));
+  right: max(0.65rem, env(safe-area-inset-right));
+  width: min(19rem, calc(100vw - 1.3rem));
+  padding: 0.65rem;
+  border: 1px solid #5c8f8780;
+  background: #091514f0;
+  color: #c5e5e0;
+  font: 11px/1.45 ui-monospace, monospace;
+}
+.inspector-row { display: flex; align-items: center; justify-content: space-between; gap: 0.45rem; margin-bottom: 0.4rem; }
+.film-inspector input { max-width: 7rem; }
+.film-inspector input[type='number'] { width: 2.95rem; }

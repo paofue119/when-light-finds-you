@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#030607" />
+    <meta name="description" content="A little magic awaits. Follow a star through the dark to a Christmas wish made for you." />
+    <title>When Light Finds You</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <main class="installation" id="installation" data-mode="opening">
+      <div id="stage" class="stage" role="region" aria-label="Three-dimensional starlight">
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <img id="still" class="stage-still" alt="A finely branched Christmas tree made of aquamarine stardust, with an icy star at its crown." hidden />
+        <div class="still-star" aria-hidden="true"></div>
+        <div class="motion-shade" id="motion-shade" aria-hidden="true" hidden></div>
+      </div>
+      <div id="opening" class="opening">
+        <p class="wordmark">When Light Finds You</p>
+        <section class="invitation">
+          <h1>A little magic awaits.</h1>
+          <form id="journey-form">
+            <label for="your-name">May I know your name?</label>
+            <input id="your-name" type="text" placeholder="Your name" autocomplete="off"
+              autocapitalize="words" spellcheck="false" enterkeyhint="go" maxlength="120" dir="auto"
+              aria-describedby="name-error" required />
+            <p id="name-error" class="name-error" aria-live="polite"></p>
+            <button class="begin" id="begin" type="submit" disabled>Begin your journey <span class="arrow" aria-hidden="true"></span></button>
+          </form>
+        </section>
+        <p class="year">Christmas 2026</p>
+      </div>
+      <section id="greeting" class="greeting" aria-label="Your Christmas greeting" tabindex="-1" hidden>
+        <p id="wish" class="wish">Merry Christmas</p>
+        <p id="recipient" class="recipient"><span id="to" class="to">to</span>
+          <bdi id="recipient-name" class="recipient-name"></bdi>
+        </p>
+        <p id="signature" class="signature">from Wen Zitong</p>
+      </section>
+      <footer class="viewer-tools" id="viewer-tools" hidden>
+        <span id="keyboard-hint" class="screen-reader">Use the arrow keys to orbit, plus and minus to zoom, or Home to reset the view.</span>
+        <p class="viewer-hint" id="viewer-hint" hidden>
+          <span class="pointer-hint">Drag to orbit <span aria-hidden="true">·</span> Scroll to zoom</span>
+          <span class="touch-hint">Drag to orbit <span aria-hidden="true">·</span> Pinch to zoom</span>
+        </p>
+        <div class="viewer-actions">
+          <button type="button" id="reset-view" hidden>Reset view</button>
+          <button type="button" id="replay" hidden>Replay</button>
+          <button type="button" id="sound" class="sound" aria-pressed="true">
+            <span class="sound-mark" aria-hidden="true"><i></i><i></i><i></i></span><span id="sound-label">Sound on</span>
+          </button>
+          <button type="button" id="skip" aria-label="Skip film">Skip</button>
+        </div>
+      </footer>
+      <p class="scene-status" id="scene-status" role="status" hidden></p>
+      <p class="screen-reader" id="announcer" role="status"></p>
+      <noscript><p class="scene-status">Enable JavaScript to view the sculpture.</p></noscript>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
